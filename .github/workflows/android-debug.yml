@@ -34,16 +34,33 @@ jobs:
           gradle-version: "9.1.0"
 
       - name: Build debug APK
-        run: gradle --no-daemon :app:assembleDebug
+        run: |
+          set -o pipefail
+          gradle --no-daemon --stacktrace :app:assembleDebug 2>&1 | tee build.log
+
+      - name: Surface compiler errors
+        if: failure()
+        run: |
+          grep -E '^(e: |w: file|FAILURE|What went wrong)|error:|Execution failed|Could not' build.log \
+            | head -60 | while IFS= read -r line; do
+                echo "::error::${line:0:900}"
+              done
+          tail -120 build.log > build-tail.log
 
       - name: Collect APK
+        if: success()
         run: |
           mkdir -p out
           cp app/build/outputs/apk/debug/*.apk out/DroidExe-debug.apk
           sha256sum out/DroidExe-debug.apk > out/DroidExe-debug.apk.sha256
 
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: DroidExe-debug-apk
-          path: out/
+          path: |
+            out/
+            build.log
+            build-tail.log
+          if-no-files-found: ignore
           retention-days: 14
