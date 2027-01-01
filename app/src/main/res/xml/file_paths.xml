@@ -1,0 +1,6 @@
+<!-- res/xml/file_paths.xml -->
+<paths>
+    <files-path name="logs" path="droidexe/logs/" />
+    <cache-path name="temp" path="." />
+    <external-path name="external_root" path="." />
+</paths>

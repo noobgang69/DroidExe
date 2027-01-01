@@ -1,0 +1,14 @@
+# Build outputs and local tooling
+build/
+.gradle/
+.idea/
+*.iml
+local.properties
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.keystore
+*.jks
+.DS_Store

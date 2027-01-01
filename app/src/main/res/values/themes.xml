@@ -1,0 +1,11 @@
+<!-- res/values/themes.xml -->
+<resources>
+    <style name="Theme.DroidExe" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+    <style name="Theme.DroidExe.Fullscreen" parent="Theme.DroidExe">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowKeepScreenOn">true</item>
+    </style>
+</resources>

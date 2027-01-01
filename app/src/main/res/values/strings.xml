@@ -1,0 +1,5 @@
+<!-- res/values/strings.xml -->
+<resources>
+    <string name="app_name">DroidExe</string>
+    <string name="permission_storage_rationale">All-files access is required to scan Windows/Unity/Ren\'Py folders, auto-create save directories, and resolve symlinks.</string>
+</resources>
