@@ -1,0 +1,166 @@
+{
+  "repo": {
+    "commit": "21fb449e9792825dfbaa220c307c0da7f18d074d",
+    "date": "2026-12-10 17:11:48 -0300",
+    "subject": "Update README.md"
+  },
+  "inventory": {
+    "total_files": 147,
+    "total_bytes": 343239276,
+    "by_extension": {
+      ".icp": 53,
+      ".h": 49,
+      ".tzst": 19,
+      ".txt": 7,
+      ".c": 6,
+      ".msi": 4,
+      "(none)": 2,
+      ".md": 2,
+      ".conf": 2,
+      ".png": 1,
+      ".yml": 1,
+      ".sh": 1
+    },
+    "by_top_level_dir": {
+      "input_controls": 54,
+      "android_alsa": 53,
+      "installable_components": 24,
+      "glibc_patches": 6,
+      "(root)": 4,
+      "wine_addons": 4,
+      ".github": 2
+    }
+  },
+  "components": {
+    "box64": {
+      "packages": [
+        "box64-0.3.5.tzst",
+        "box64-0.3.7.tzst",
+        "box64-0.4.5.tzst"
+      ],
+      "index_txt": [
+        "box64-0.3.5.tzst",
+        "box64-0.3.7.tzst",
+        "box64-0.4.5.tzst"
+      ]
+    },
+    "dxvk": {
+      "packages": [
+        "dxvk-0.96.tzst",
+        "dxvk-1.4.2.tzst",
+        "dxvk-1.7.2.tzst",
+        "dxvk-2.2.tzst",
+        "dxvk-2.3.1.tzst",
+        "dxvk-2.5.2.tzst",
+        "dxvk-2.6.1.tzst"
+      ],
+      "index_txt": [
+        "dxvk-0.96.tzst",
+        "dxvk-1.4.2.tzst",
+        "dxvk-1.7.2.tzst",
+        "dxvk-2.2.tzst",
+        "dxvk-2.3.1.tzst",
+        "dxvk-2.5.2.tzst",
+        "dxvk-2.6.1.tzst"
+      ]
+    },
+    "turnip": {
+      "packages": [
+        "turnip-24.1.0.tzst",
+        "turnip-25.0.0.tzst",
+        "turnip-26.0.3.tzst"
+      ],
+      "index_txt": [
+        "turnip-24.1.0.tzst",
+        "turnip-25.0.0.tzst",
+        "turnip-26.0.3.tzst"
+      ]
+    },
+    "vkd3d": {
+      "packages": [
+        "vkd3d-2.12.tzst",
+        "vkd3d-2.14.1.tzst",
+        "vkd3d-3.0b.tzst"
+      ],
+      "index_txt": [
+        "vkd3d-2.12.tzst",
+        "vkd3d-2.14.1.tzst",
+        "vkd3d-3.0b.tzst"
+      ]
+    },
+    "wined3d": {
+      "packages": [
+        "wined3d-10.0.tzst",
+        "wined3d-4.21.tzst",
+        "wined3d-7.8.tzst"
+      ],
+      "index_txt": [
+        "wined3d-4.21.tzst",
+        "wined3d-7.8.tzst",
+        "wined3d-10.0.tzst"
+      ]
+    }
+  },
+  "input_control_profiles": [
+    "Alien Versus Predator",
+    "Alpha Protocol",
+    "Bioshock",
+    "Call of Juarez Gunslinger",
+    "Cyber Shadow",
+    "Dark Souls 2",
+    "Deus Ex Human Revolution",
+    "Divinity 2 DC",
+    "Drakensang",
+    "Driver Parallel Lines",
+    "Fallout 3",
+    "Far Cry 4",
+    "Final Fantasy 8",
+    "Final Fantasy Type-0",
+    "FlatOut 2",
+    "Front Mission Evolved",
+    "GTA 5",
+    "Gravity Circuit",
+    "Hitman 2",
+    "IGI 2",
+    "Infernal",
+    "La Mulana",
+    "Marvel Ultimate Alliance",
+    "Mass Effect 2",
+    "Metro 2033",
+    "Oblivion",
+    "Prey",
+    "Psychonauts",
+    "Quake 4",
+    "RAGE",
+    "Rayman 3",
+    "Risen 2",
+    "Second Sight",
+    "Shovel Knight",
+    "Singularity",
+    "Skyrim",
+    "Sonic Generations",
+    "Sonic Mania",
+    "Spiderman Shattered Dimensions",
+    "Stalker CS",
+    "Star Wars Jedi Knight 2",
+    "SteamWorld Dig 2",
+    "Sunset Overdrive",
+    "The Alliance Alive",
+    "The Forest",
+    "The Saboteur",
+    "Turok 2",
+    "Turok Evolution",
+    "Ultima Underworld",
+    "Unepic",
+    "Wolfenstein",
+    "Xanadu Next",
+    "Ys Origin"
+  ],
+  "wine_addons": [
+    "wine-gecko-2.47.4-x86.msi",
+    "wine-gecko-2.47.4-x86_64.msi",
+    "wine-mono-10.1.0-x86.msi",
+    "wine-mono-9.0.0-x86.msi"
+  ],
+  "submodules": "[submodule \"app\"]\n\tpath = app\n\turl = https://github.com/brunodev85/winlator-app\n\tbranch = main\n[submodule \"vortek\"]\n\tpath = vortek\n\turl = https://github.com/brunodev85/vortek\n\tbranch = main\n[submodule \"gladio\"]\n\tpath = gladio\n\turl = https://github.com/brunodev85/gladio\n\tbranch = main\n"
+}

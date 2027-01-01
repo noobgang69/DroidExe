@@ -1,0 +1,2488 @@
+{
+  "repo": {
+    "commit": "6179f856dc9b16f6c632e4d9ca2691180af0d181",
+    "date": "2026-12-29 09:14:30 -0300",
+    "subject": "Merge pull request #152 from danyshs/feat/file-manager-create-shortcut"
+  },
+  "inventory": {
+    "total_files": 957,
+    "total_bytes": 169838608,
+    "by_extension": {
+      ".java": 288,
+      ".h": 187,
+      ".png": 156,
+      ".xml": 121,
+      ".c": 79,
+      ".tzst": 25,
+      ".so": 24,
+      ".json": 10,
+      "(none)": 9,
+      ".txt": 9,
+      ".cpp": 9,
+      ".md": 7,
+      ".glsl": 6,
+      ".icp": 4,
+      ".gradle": 3,
+      ".py": 3,
+      ".properties": 2,
+      ".pyc": 2,
+      ".bat": 1,
+      ".yml": 1,
+      ".pro": 1,
+      ".box64rc": 1,
+      ".ini": 1,
+      ".pass1": 1,
+      ".sf2": 1,
+      ".in": 1,
+      ".sh": 1,
+      ".s": 1,
+      ".bp": 1,
+      ".csv": 1,
+      ".jar": 1
+    },
+    "by_top_level_dir": {
+      "app": 934,
+      ".idea": 11,
+      "(root)": 9,
+      "gradle": 2,
+      ".github": 1
+    }
+  },
+  "manifest": {
+    "package": "com.winlator",
+    "version_name": null,
+    "version_code": null,
+    "min_sdk": null,
+    "target_sdk": null,
+    "permissions": [
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+      "android.permission.INTERNET",
+      "android.permission.MODIFY_AUDIO_SETTINGS",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.VIBRATE",
+      "android.permission.WAKE_LOCK",
+      "android.permission.WRITE_EXTERNAL_STORAGE"
+    ],
+    "features": [],
+    "components": {
+      "activity": [
+        {
+          "name": "com.winlator.MainActivity",
+          "exported": "true",
+          "process": null
+        },
+        {
+          "name": "com.winlator.XServerDisplayActivity",
+          "exported": "false",
+          "process": null
+        },
+        {
+          "name": "com.winlator.ControlsEditorActivity",
+          "exported": "false",
+          "process": null
+        },
+        {
+          "name": "com.winlator.ExternalControllerBindingsActivity",
+          "exported": "false",
+          "process": null
+        }
+      ],
+      "service": [
+        {
+          "name": "com.winlator.services.ForegroundService",
+          "exported": "false",
+          "process": null
+        }
+      ],
+      "receiver": [],
+      "provider": [
+        {
+          "name": "androidx.core.content.FileProvider",
+          "exported": "false",
+          "process": null
+        }
+      ],
+      "application_attributes": {
+        "icon": "@mipmap/ic_launcher",
+        "appCategory": "game",
+        "isGame": "true",
+        "extractNativeLibs": "true",
+        "allowAudioPlaybackCapture": "true",
+        "label": "@string/app_name"
+      }
+    }
+  },
+  "gradle_app": {
+    "versionCode": "34",
+    "versionName": "11.3",
+    "namespace": "'com.winlator'",
+    "applicationId": "'com.winlator'",
+    "sdk_declarations": [
+      {
+        "line": 5,
+        "key": "compileSdk",
+        "value": 35,
+        "text": "compileSdk 35"
+      },
+      {
+        "line": 9,
+        "key": "minSdkVersion",
+        "value": 26,
+        "text": "minSdkVersion 26"
+      },
+      {
+        "line": 10,
+        "key": "targetSdkVersion",
+        "value": 28,
+        "text": "targetSdkVersion 28"
+      }
+    ],
+    "dependency_lines": [
+      "testImplementation 'junit:junit:4.13.2'",
+      "implementation 'androidx.appcompat:appcompat:1.4.0'",
+      "implementation 'androidx.preference:preference:1.2.1'",
+      "implementation 'com.google.android.material:material:1.4.0'",
+      "implementation 'com.github.luben:zstd-jni:1.5.6-10@aar'",
+      "implementation 'org.tukaani:xz:1.12'",
+      "implementation 'org.apache.commons:commons-compress:1.28.0'",
+      "implementation 'androidx.lifecycle:lifecycle-process:2.5.1'"
+    ],
+    "dependency_count": 8
+  },
+  "java_sources": {
+    "packages": {
+      "com.winlator": {
+        "files": 11,
+        "lines": 4832
+      },
+      "com.winlator.alsaserver": {
+        "files": 4,
+        "lines": 430
+      },
+      "com.winlator.box64": {
+        "files": 4,
+        "lines": 404
+      },
+      "com.winlator.container": {
+        "files": 11,
+        "lines": 1504
+      },
+      "com.winlator.contentdialog": {
+        "files": 19,
+        "lines": 1864
+      },
+      "com.winlator.core": {
+        "files": 35,
+        "lines": 5444
+      },
+      "com.winlator.inputcontrols": {
+        "files": 10,
+        "lines": 2594
+      },
+      "com.winlator.math": {
+        "files": 2,
+        "lines": 182
+      },
+      "com.winlator.renderer": {
+        "files": 9,
+        "lines": 1042
+      },
+      "com.winlator.renderer.effects": {
+        "files": 4,
+        "lines": 206
+      },
+      "com.winlator.renderer.material": {
+        "files": 4,
+        "lines": 254
+      },
+      "com.winlator.services": {
+        "files": 2,
+        "lines": 590
+      },
+      "com.winlator.sysvshm": {
+        "files": 4,
+        "lines": 176
+      },
+      "com.winlator.widget": {
+        "files": 17,
+        "lines": 3274
+      },
+      "com.winlator.win32": {
+        "files": 6,
+        "lines": 1429
+      },
+      "com.winlator.winhandler": {
+        "files": 11,
+        "lines": 1581
+      },
+      "com.winlator.xconnector": {
+        "files": 8,
+        "lines": 564
+      },
+      "com.winlator.xenvironment": {
+        "files": 4,
+        "lines": 377
+      },
+      "com.winlator.xenvironment.components": {
+        "files": 8,
+        "lines": 775
+      },
+      "com.winlator.xserver": {
+        "files": 37,
+        "lines": 4435
+      },
+      "com.winlator.xserver.errors": {
+        "files": 18,
+        "lines": 177
+      },
+      "com.winlator.xserver.events": {
+        "files": 29,
+        "lines": 995
+      },
+      "com.winlator.xserver.extensions": {
+        "files": 11,
+        "lines": 1821
+      },
+      "com.winlator.xserver.requests": {
+        "files": 11,
+        "lines": 1120
+      }
+    },
+    "files": {
+      "com.winlator": [
+        {
+          "file": "BaseFileManagerFragment.java",
+          "lines": 205,
+          "declares": [
+            "BaseFileManagerFragment",
+            "ViewStyle",
+            "Clipboard"
+          ]
+        },
+        {
+          "file": "ContainerDetailFragment.java",
+          "lines": 554,
+          "declares": [
+            "ContainerDetailFragment"
+          ]
+        },
+        {
+          "file": "ContainerFileManagerFragment.java",
+          "lines": 494,
+          "declares": [
+            "ContainerFileManagerFragment",
+            "LoadIconTask",
+            "FileInfoAdapter",
+            "ViewHolder"
+          ]
+        },
+        {
+          "file": "ContainersFragment.java",
+          "lines": 190,
+          "declares": [
+            "ContainersFragment",
+            "ContainersAdapter",
+            "ViewHolder"
+          ]
+        },
+        {
+          "file": "ControlsEditorActivity.java",
+          "lines": 488,
+          "declares": [
+            "ControlsEditorActivity"
+          ]
+        },
+        {
+          "file": "ExternalControllerBindingsActivity.java",
+          "lines": 295,
+          "declares": [
+            "ExternalControllerBindingsActivity",
+            "ControllerBindingsAdapter",
+            "ViewHolder"
+          ]
+        },
+        {
+          "file": "InputControlsFragment.java",
+          "lines": 361,
+          "declares": [
+            "InputControlsFragment"
+          ]
+        },
+        {
+          "file": "MainActivity.java",
+          "lines": 219,
+          "declares": [
+            "MainActivity"
+          ]
+        },
+        {
+          "file": "SettingsFragment.java",
+          "lines": 627,
+          "declares": [
+            "SettingsFragment"
+          ]
+        },
+        {
+          "file": "ShortcutsFragment.java",
+          "lines": 252,
+          "declares": [
+            "ShortcutsFragment",
+            "ShortcutsAdapter",
+            "ViewHolder"
+          ]
+        },
+        {
+          "file": "XServerDisplayActivity.java",
+          "lines": 1147,
+          "declares": [
+            "XServerDisplayActivity"
+          ]
+        }
+      ],
+      "com.winlator.alsaserver": [
+        {
+          "file": "ALSAClient.java",
+          "lines": 278,
+          "declares": [
+            "ALSAClient",
+            "DataType",
+            "Options"
+          ]
+        },
+        {
+          "file": "ALSAClientConnectionHandler.java",
+          "lines": 23,
+          "declares": [
+            "ALSAClientConnectionHandler"
+          ]
+        },
+        {
+          "file": "ALSARequestHandler.java",
+          "lines": 116,
+          "declares": [
+            "ALSARequestHandler"
+          ]
+        },
+        {
+          "file": "RequestCodes.java",
+          "lines": 13,
+          "declares": [
+            "RequestCodes"
+          ]
+        }
+      ],
+      "com.winlator.box64": [
+        {
+          "file": "Box64EditPresetDialog.java",
+          "lines": 125,
+          "declares": [
+            "Box64EditPresetDialog"
+          ]
+        },
+        {
+          "file": "Box64Preset.java",
+          "lines": 29,
+          "declares": [
+            "Box64Preset"
+          ]
+        },
+        {
+          "file": "Box64PresetManager.java",
+          "lines": 216,
+          "declares": [
+            "Box64PresetManager"
+          ]
+        },
+        {
+          "file": "Box64Utils.java",
+          "lines": 34,
+          "declares": [
+            "Box64Utils"
+          ]
+        }
+      ],
+      "com.winlator.container": [
+        {
+          "file": "AudioDrivers.java",
+          "lines": 7,
+          "declares": [
+            "AudioDrivers"
+          ]
+        },
+        {
+          "file": "Container.java",
+          "lines": 435,
+          "declares": [
+            "Container"
+          ]
+        },
+        {
+          "file": "ContainerManager.java",
+          "lines": 273,
+          "declares": [
+            "ContainerManager"
+          ]
+        },
+        {
+          "file": "DXWrapperPicker.java",
+          "lines": 87,
+          "declares": [
+            "DXWrapperPicker"
+          ]
+        },
+        {
+          "file": "DXWrappers.java",
+          "lines": 47,
+          "declares": [
+            "DXWrappers"
+          ]
+        },
+        {
+          "file": "Drive.java",
+          "lines": 12,
+          "declares": [
+            "Drive"
+          ]
+        },
+        {
+          "file": "FileInfo.java",
+          "lines": 95,
+          "declares": [
+            "FileInfo",
+            "Type"
+          ]
+        },
+        {
+          "file": "GraphicsDriverPicker.java",
+          "lines": 73,
+          "declares": [
+            "GraphicsDriverPicker"
+          ]
+        },
+        {
+          "file": "GraphicsDrivers.java",
+          "lines": 85,
+          "declares": [
+            "GraphicsDrivers"
+          ]
+        },
+        {
+          "file": "Shortcut.java",
+          "lines": 170,
+          "declares": [
+            "Shortcut"
+          ]
+        },
+        {
+          "file": "ShortcutCreator.java",
+          "lines": 220,
+          "declares": [
+            "ShortcutCreator",
+            "CreateResult",
+            "TargetSpec"
+          ]
+        }
+      ],
+      "com.winlator.contentdialog": [
+        {
+          "file": "AboutDialog.java",
+          "lines": 44,
+          "declares": [
+            "AboutDialog"
+          ]
+        },
+        {
+          "file": "ActiveWindowsDialog.java",
+          "lines": 127,
+          "declares": [
+            "ActiveWindowsDialog"
+          ]
+        },
+        {
+          "file": "AddEnvVarDialog.java",
+          "lines": 41,
+          "declares": [
+            "AddEnvVarDialog"
+          ]
+        },
+        {
+          "file": "AudioDriverConfigDialog.java",
+          "lines": 40,
+          "declares": [
+            "AudioDriverConfigDialog"
+          ]
+        },
+        {
+          "file": "ContentDialog.java",
+          "lines": 202,
+          "declares": [
+            "ContentDialog"
+          ]
+        },
+        {
+          "file": "CreateFolderDialog.java",
+          "lines": 46,
+          "declares": [
+            "CreateFolderDialog",
+            "OnCreateFolderListener"
+          ]
+        },
+        {
+          "file": "DXVKConfigDialog.java",
+          "lines": 124,
+          "declares": [
+            "DXVKConfigDialog"
+          ]
+        },
+        {
+          "file": "DebugDialog.java",
+          "lines": 53,
+          "declares": [
+            "DebugDialog"
+          ]
+        },
+        {
+          "file": "FileInfoDialog.java",
+          "lines": 112,
+          "declares": [
+            "FileInfoDialog"
+          ]
+        },
+        {
+          "file": "GamepadPlayerConfigDialog.java",
+          "lines": 76,
+          "declares": [
+            "GamepadPlayerConfigDialog"
+          ]
+        },
+        {
+          "file": "ScreenEffectDialog.java",
+          "lines": 216,
+          "declares": [
+            "ScreenEffectDialog"
+          ]
+        },
+        {
+          "file": "ShortcutSettingsDialog.java",
+          "lines": 247,
+          "declares": [
+            "ShortcutSettingsDialog"
+          ]
+        },
+        {
+          "file": "SoundFontTestDialog.java",
+          "lines": 67,
+          "declares": [
+            "SoundFontTestDialog"
+          ]
+        },
+        {
+          "file": "StorageInfoDialog.java",
+          "lines": 99,
+          "declares": [
+            "StorageInfoDialog"
+          ]
+        },
+        {
+          "file": "TurnipConfigDialog.java",
+          "lines": 77,
+          "declares": [
+            "TurnipConfigDialog"
+          ]
+        },
+        {
+          "file": "VKD3DConfigDialog.java",
+          "lines": 49,
+          "declares": [
+            "VKD3DConfigDialog"
+          ]
+        },
+        {
+          "file": "VirGLConfigDialog.java",
+          "lines": 53,
+          "declares": [
+            "VirGLConfigDialog"
+          ]
+        },
+        {
+          "file": "VortekConfigDialog.java",
+          "lines": 96,
+          "declares": [
+            "VortekConfigDialog"
+          ]
+        },
+        {
+          "file": "WineD3DConfigDialog.java",
+          "lines": 95,
+          "declares": [
+            "WineD3DConfigDialog"
+          ]
+        }
+      ],
+      "com.winlator.core": [
+        {
+          "file": "AppUtils.java",
+          "lines": 389,
+          "declares": [
+            "AppUtils",
+            "RestartApplicationOptions"
+          ]
+        },
+        {
+          "file": "ArrayUtils.java",
+          "lines": 93,
+          "declares": [
+            "ArrayUtils"
+          ]
+        },
+        {
+          "file": "BatteryUtils.java",
+          "lines": 39,
+          "declares": [
+            "BatteryUtils"
+          ]
+        },
+        {
+          "file": "Bitmask.java",
+          "lines": 85,
+          "declares": [
+            "Bitmask"
+          ]
+        },
+        {
+          "file": "CPUStatus.java",
+          "lines": 76,
+          "declares": [
+            "CPUStatus"
+          ]
+        },
+        {
+          "file": "Callback.java",
+          "lines": 6,
+          "declares": [
+            "Callback"
+          ]
+        },
+        {
+          "file": "CubicBezierInterpolator.java",
+          "lines": 62,
+          "declares": [
+            "CubicBezierInterpolator"
+          ]
+        },
+        {
+          "file": "CursorLocker.java",
+          "lines": 81,
+          "declares": [
+            "CursorLocker"
+          ]
+        },
+        {
+          "file": "DefaultVersion.java",
+          "lines": 51,
+          "declares": [
+            "DefaultVersion"
+          ]
+        },
+        {
+          "file": "DownloadProgressDialog.java",
+          "lines": 88,
+          "declares": [
+            "DownloadProgressDialog"
+          ]
+        },
+        {
+          "file": "ElfHelper.java",
+          "lines": 31,
+          "declares": [
+            "ElfHelper"
+          ]
+        },
+        {
+          "file": "EnvVars.java",
+          "lines": 90,
+          "declares": [
+            "EnvVars"
+          ]
+        },
+        {
+          "file": "FileUtils.java",
+          "lines": 421,
+          "declares": [
+            "FileUtils"
+          ]
+        },
+        {
+          "file": "GPUHelper.java",
+          "lines": 176,
+          "declares": [
+            "GPUHelper",
+            "VkPresentMode"
+          ]
+        },
+        {
+          "file": "GeneralComponents.java",
+          "lines": 436,
+          "declares": [
+            "GeneralComponents",
+            "InstallMode",
+            "Type"
+          ]
+        },
+        {
+          "file": "HttpUtils.java",
+          "lines": 93,
+          "declares": [
+            "HttpUtils"
+          ]
+        },
+        {
+          "file": "ImageUtils.java",
+          "lines": 165,
+          "declares": [
+            "ImageUtils"
+          ]
+        },
+        {
+          "file": "KeyValueSet.java",
+          "lines": 141,
+          "declares": [
+            "KeyValueSet"
+          ]
+        },
+        {
+          "file": "LocaleHelper.java",
+          "lines": 52,
+          "declares": [
+            "LocaleHelper"
+          ]
+        },
+        {
+          "file": "NetworkHelper.java",
+          "lines": 106,
+          "declares": [
+            "NetworkHelper",
+            "IFAddress"
+          ]
+        },
+        {
+          "file": "PreloaderDialog.java",
+          "lines": 63,
+          "declares": [
+            "PreloaderDialog"
+          ]
+        },
+        {
+          "file": "ProcessHelper.java",
+          "lines": 351,
+          "declares": [
+            "ProcessHelper",
+            "PState",
+            "PStat"
+          ]
+        },
+        {
+          "file": "SaveMemoryTask.java",
+          "lines": 60,
+          "declares": [
+            "SaveMemoryTask"
+          ]
+        },
+        {
+          "file": "StreamUtils.java",
+          "lines": 55,
+          "declares": [
+            "StreamUtils"
+          ]
+        },
+        {
+          "file": "StringUtils.java",
+          "lines": 135,
+          "declares": [
+            "StringUtils"
+          ]
+        },
+        {
+          "file": "TarCompressorUtils.java",
+          "lines": 250,
+          "declares": [
+            "TarCompressorUtils",
+            "Type",
+            "OnExtractFileListener"
+          ]
+        },
+        {
+          "file": "UnitUtils.java",
+          "lines": 14,
+          "declares": [
+            "UnitUtils"
+          ]
+        },
+        {
+          "file": "Win32AppWorkarounds.java",
+          "lines": 224,
+          "declares": [
+            "Win32AppWorkarounds",
+            "Workaround",
+            "MultiWorkaround",
+            "WindowWorkaround",
+            "EnvVarsWorkaround",
+            "ScreenSizeWorkaround",
+            "DXWrapperWorkaround",
+            "WinComponentsWorkaround",
+            "PreExecWorkaround"
+          ]
+        },
+        {
+          "file": "WineInfo.java",
+          "lines": 108,
+          "declares": [
+            "WineInfo"
+          ]
+        },
+        {
+          "file": "WineInstaller.java",
+          "lines": 204,
+          "declares": [
+            "WineInstaller"
+          ]
+        },
+        {
+          "file": "WineRegistryEditor.java",
+          "lines": 449,
+          "declares": [
+            "WineRegistryEditor",
+            "Location"
+          ]
+        },
+        {
+          "file": "WineStartMenuCreator.java",
+          "lines": 81,
+          "declares": [
+            "WineStartMenuCreator"
+          ]
+        },
+        {
+          "file": "WineThemeManager.java",
+          "lines": 192,
+          "declares": [
+            "WineThemeManager",
+            "Theme",
+            "BackgroundType",
+            "ThemeInfo"
+          ]
+        },
+        {
+          "file": "WineUtils.java",
+          "lines": 380,
+          "declares": [
+            "WineUtils"
+          ]
+        },
+        {
+          "file": "ZipUtils.java",
+          "lines": 197,
+          "declares": [
+            "ZipUtils"
+          ]
+        }
+      ],
+      "com.winlator.inputcontrols": [
+        {
+          "file": "Binding.java",
+          "lines": 166,
+          "declares": [
+            "Binding"
+          ]
+        },
+        {
+          "file": "ControlElement.java",
+          "lines": 1094,
+          "declares": [
+            "ControlElement",
+            "Type",
+            "Shape",
+            "Range"
+          ]
+        },
+        {
+          "file": "ControlsProfile.java",
+          "lines": 287,
+          "declares": [
+            "ControlsProfile"
+          ]
+        },
+        {
+          "file": "ExternalController.java",
+          "lines": 375,
+          "declares": [
+            "ExternalController"
+          ]
+        },
+        {
+          "file": "ExternalControllerBinding.java",
+          "lines": 95,
+          "declares": [
+            "ExternalControllerBinding"
+          ]
+        },
+        {
+          "file": "GamepadSlot.java",
+          "lines": 14,
+          "declares": [
+            "GamepadSlot"
+          ]
+        },
+        {
+          "file": "GamepadState.java",
+          "lines": 66,
+          "declares": [
+            "GamepadState"
+          ]
+        },
+        {
+          "file": "GamepadVibration.java",
+          "lines": 102,
+          "declares": [
+            "GamepadVibration"
+          ]
+        },
+        {
+          "file": "InputControlsManager.java",
+          "lines": 252,
+          "declares": [
+            "InputControlsManager"
+          ]
+        },
+        {
+          "file": "RangeScroller.java",
+          "lines": 143,
+          "declares": [
+            "RangeScroller"
+          ]
+        }
+      ],
+      "com.winlator.math": [
+        {
+          "file": "Mathf.java",
+          "lines": 75,
+          "declares": [
+            "Mathf"
+          ]
+        },
+        {
+          "file": "XForm.java",
+          "lines": 107,
+          "declares": [
+            "XForm"
+          ]
+        }
+      ],
+      "com.winlator.renderer": [
+        {
+          "file": "EffectComposer.java",
+          "lines": 92,
+          "declares": [
+            "EffectComposer"
+          ]
+        },
+        {
+          "file": "FullscreenTransformation.java",
+          "lines": 35,
+          "declares": [
+            "FullscreenTransformation"
+          ]
+        },
+        {
+          "file": "GLRenderer.java",
+          "lines": 474,
+          "declares": [
+            "GLRenderer"
+          ]
+        },
+        {
+          "file": "GPUImage.java",
+          "lines": 108,
+          "declares": [
+            "GPUImage"
+          ]
+        },
+        {
+          "file": "RenderTarget.java",
+          "lines": 38,
+          "declares": [
+            "RenderTarget"
+          ]
+        },
+        {
+          "file": "RenderableWindow.java",
+          "lines": 20,
+          "declares": [
+            "RenderableWindow"
+          ]
+        },
+        {
+          "file": "Texture.java",
+          "lines": 168,
+          "declares": [
+            "Texture"
+          ]
+        },
+        {
+          "file": "VertexAttribute.java",
+          "lines": 80,
+          "declares": [
+            "VertexAttribute"
+          ]
+        },
+        {
+          "file": "ViewTransformation.java",
+          "lines": 27,
+          "declares": [
+            "ViewTransformation"
+          ]
+        }
+      ],
+      "com.winlator.renderer.effects": [
+        {
+          "file": "CRTEffect.java",
+          "lines": 43,
+          "declares": [
+            "CRTEffect"
+          ]
+        },
+        {
+          "file": "ColorEffect.java",
+          "lines": 79,
+          "declares": [
+            "ColorEffect"
+          ]
+        },
+        {
+          "file": "Effect.java",
+          "lines": 17,
+          "declares": [
+            "Effect"
+          ]
+        },
+        {
+          "file": "FXAAEffect.java",
+          "lines": 67,
+          "declares": [
+            "FXAAEffect"
+          ]
+        }
+      ],
+      "com.winlator.renderer.material": [
+        {
+          "file": "CursorMaterial.java",
+          "lines": 49,
+          "declares": [
+            "CursorMaterial",
+            "Uniforms"
+          ]
+        },
+        {
+          "file": "ScreenMaterial.java",
+          "lines": 42,
+          "declares": [
+            "ScreenMaterial",
+            "Uniforms"
+          ]
+        },
+        {
+          "file": "ShaderMaterial.java",
+          "lines": 113,
+          "declares": [
+            "ShaderMaterial",
+            "Uniform"
+          ]
+        },
+        {
+          "file": "WindowMaterial.java",
+          "lines": 50,
+          "declares": [
+            "WindowMaterial",
+            "Uniforms"
+          ]
+        }
+      ],
+      "com.winlator.services": [
+        {
+          "file": "ForegroundService.java",
+          "lines": 401,
+          "declares": [
+            "ForegroundService"
+          ]
+        },
+        {
+          "file": "NotificationUtils.java",
+          "lines": 189,
+          "declares": [
+            "NotificationUtils"
+          ]
+        }
+      ],
+      "com.winlator.sysvshm": [
+        {
+          "file": "RequestCodes.java",
+          "lines": 8,
+          "declares": [
+            "RequestCodes"
+          ]
+        },
+        {
+          "file": "SysVSHMConnectionHandler.java",
+          "lines": 21,
+          "declares": [
+            "SysVSHMConnectionHandler"
+          ]
+        },
+        {
+          "file": "SysVSHMRequestHandler.java",
+          "lines": 49,
+          "declares": [
+            "SysVSHMRequestHandler"
+          ]
+        },
+        {
+          "file": "SysVSharedMemory.java",
+          "lines": 98,
+          "declares": [
+            "SysVSharedMemory",
+            "SHMemory"
+          ]
+        }
+      ],
+      "com.winlator.widget": [
+        {
+          "file": "CPUListView.java",
+          "lines": 87,
+          "declares": [
+            "CPUListView"
+          ]
+        },
+        {
+          "file": "ColorPickerView.java",
+          "lines": 128,
+          "declares": [
+            "ColorPickerView"
+          ]
+        },
+        {
+          "file": "EnvVarsView.java",
+          "lines": 166,
+          "declares": [
+            "EnvVarsView",
+            "GetValueCallback"
+          ]
+        },
+        {
+          "file": "FrameRating.java",
+          "lines": 142,
+          "declares": [
+            "FrameRating",
+            "Mode"
+          ]
+        },
+        {
+          "file": "GPUCardAdapter.java",
+          "lines": 73,
+          "declares": [
+            "GPUCardAdapter",
+            "GPUCard"
+          ]
+        },
+        {
+          "file": "ImagePickerView.java",
+          "lines": 141,
+          "declares": [
+            "ImagePickerView"
+          ]
+        },
+        {
+          "file": "InputControlsView.java",
+          "lines": 576,
+          "declares": [
+            "InputControlsView"
+          ]
+        },
+        {
+          "file": "LogView.java",
+          "lines": 288,
+          "declares": [
+            "LogView"
+          ]
+        },
+        {
+          "file": "MagnifierView.java",
+          "lines": 151,
+          "declares": [
+            "MagnifierView"
+          ]
+        },
+        {
+          "file": "MultiSelectionComboBox.java",
+          "lines": 123,
+          "declares": [
+            "MultiSelectionComboBox"
+          ]
+        },
+        {
+          "file": "NumberPicker.java",
+          "lines": 127,
+          "declares": [
+            "NumberPicker",
+            "OnValueChangeListener"
+          ]
+        },
+        {
+          "file": "SeekBar.java",
+          "lines": 269,
+          "declares": [
+            "SeekBar",
+            "OnValueChangeListener"
+          ]
+        },
+        {
+          "file": "SimTouchController.java",
+          "lines": 149,
+          "declares": [
+            "SimTouchController",
+            "Sink",
+            "State"
+          ]
+        },
+        {
+          "file": "SimplePianoKeyboard.java",
+          "lines": 168,
+          "declares": [
+            "SimplePianoKeyboard",
+            "OnKeyListener"
+          ]
+        },
+        {
+          "file": "TaggedSelectionBox.java",
+          "lines": 108,
+          "declares": [
+            "TaggedSelectionBox",
+            "OnButtonClickListener",
+            "OnItemSelectedListener"
+          ]
+        },
+        {
+          "file": "TouchpadView.java",
+          "lines": 547,
+          "declares": [
+            "TouchpadView",
+            "Finger"
+          ]
+        },
+        {
+          "file": "XServerView.java",
+          "lines": 31,
+          "declares": [
+            "XServerView"
+          ]
+        }
+      ],
+      "com.winlator.win32": [
+        {
+          "file": "MSBitmap.java",
+          "lines": 179,
+          "declares": [
+            "MSBitmap"
+          ]
+        },
+        {
+          "file": "MSIcon.java",
+          "lines": 94,
+          "declares": [
+            "MSIcon",
+            "IconDirEntry"
+          ]
+        },
+        {
+          "file": "MSLink.java",
+          "lines": 317,
+          "declares": [
+            "MSLink",
+            "LinkInfo"
+          ]
+        },
+        {
+          "file": "MSLogFont.java",
+          "lines": 195,
+          "declares": [
+            "MSLogFont"
+          ]
+        },
+        {
+          "file": "PEParser.java",
+          "lines": 538,
+          "declares": [
+            "PEParser",
+            "FileVersionInfo",
+            "ImageResourceEntry",
+            "ImageResourceDirectoryEntry",
+            "ImageResourceDataEntry",
+            "ImageResourceDirectory",
+            "VSFixedFileInfo",
+            "StringHdr",
+            "StringTable",
+            "StringFileInfo",
+            "VSVersionInfo"
+          ]
+        },
+        {
+          "file": "WinVersions.java",
+          "lines": 106,
+          "declares": [
+            "WinVersions",
+            "WinVersion"
+          ]
+        }
+      ],
+      "com.winlator.winhandler": [
+        {
+          "file": "GamepadHandler.java",
+          "lines": 327,
+          "declares": [
+            "GamepadHandler",
+            "GamepadModel"
+          ]
+        },
+        {
+          "file": "GamepadPlayerConfig.java",
+          "lines": 19,
+          "declares": [
+            "GamepadPlayerConfig"
+          ]
+        },
+        {
+          "file": "MIDIHandler.java",
+          "lines": 299,
+          "declares": [
+            "MIDIHandler"
+          ]
+        },
+        {
+          "file": "MouseEventFlags.java",
+          "lines": 35,
+          "declares": [
+            "MouseEventFlags"
+          ]
+        },
+        {
+          "file": "OnGetProcessInfoListener.java",
+          "lines": 6,
+          "declares": [
+            "OnGetProcessInfoListener"
+          ]
+        },
+        {
+          "file": "OnPreExecListener.java",
+          "lines": 5,
+          "declares": [
+            "OnPreExecListener"
+          ]
+        },
+        {
+          "file": "ProcessInfo.java",
+          "lines": 35,
+          "declares": [
+            "ProcessInfo"
+          ]
+        },
+        {
+          "file": "RequestCodes.java",
+          "lines": 27,
+          "declares": [
+            "RequestCodes"
+          ]
+        },
+        {
+          "file": "TaskManagerDialog.java",
+          "lines": 340,
+          "declares": [
+            "TaskManagerDialog",
+            "BatteryInfo",
+            "Panel"
+          ]
+        },
+        {
+          "file": "WinEnums.java",
+          "lines": 19,
+          "declares": [
+            "WinEnums"
+          ]
+        },
+        {
+          "file": "WinHandler.java",
+          "lines": 469,
+          "declares": [
+            "WinHandler"
+          ]
+        }
+      ],
+      "com.winlator.xconnector": [
+        {
+          "file": "ConnectedClient.java",
+          "lines": 55,
+          "declares": [
+            "ConnectedClient"
+          ]
+        },
+        {
+          "file": "ConnectionHandler.java",
+          "lines": 11,
+          "declares": [
+            "ConnectionHandler"
+          ]
+        },
+        {
+          "file": "RequestHandler.java",
+          "lines": 8,
+          "declares": [
+            "RequestHandler"
+          ]
+        },
+        {
+          "file": "UnixSocketConfig.java",
+          "lines": 34,
+          "declares": [
+            "UnixSocketConfig"
+          ]
+        },
+        {
+          "file": "XConnectorEpoll.java",
+          "lines": 158,
+          "declares": [
+            "XConnectorEpoll"
+          ]
+        },
+        {
+          "file": "XInputStream.java",
+          "lines": 129,
+          "declares": [
+            "XInputStream"
+          ]
+        },
+        {
+          "file": "XOutputStream.java",
+          "lines": 161,
+          "declares": [
+            "XOutputStream"
+          ]
+        },
+        {
+          "file": "XStreamLock.java",
+          "lines": 8,
+          "declares": [
+            "XStreamLock"
+          ]
+        }
+      ],
+      "com.winlator.xenvironment": [
+        {
+          "file": "EnvironmentComponent.java",
+          "lines": 13,
+          "declares": [
+            "EnvironmentComponent"
+          ]
+        },
+        {
+          "file": "RootFS.java",
+          "lines": 104,
+          "declares": [
+            "RootFS"
+          ]
+        },
+        {
+          "file": "RootFSInstaller.java",
+          "lines": 188,
+          "declares": [
+            "RootFSInstaller"
+          ]
+        },
+        {
+          "file": "XEnvironment.java",
+          "lines": 72,
+          "declares": [
+            "XEnvironment"
+          ]
+        }
+      ],
+      "com.winlator.xenvironment.components": [
+        {
+          "file": "ALSAServerComponent.java",
+          "lines": 37,
+          "declares": [
+            "ALSAServerComponent"
+          ]
+        },
+        {
+          "file": "GuestProgramLauncherComponent.java",
+          "lines": 205,
+          "declares": [
+            "GuestProgramLauncherComponent"
+          ]
+        },
+        {
+          "file": "NetworkInfoUpdateComponent.java",
+          "lines": 67,
+          "declares": [
+            "NetworkInfoUpdateComponent"
+          ]
+        },
+        {
+          "file": "PulseAudioComponent.java",
+          "lines": 94,
+          "declares": [
+            "PulseAudioComponent"
+          ]
+        },
+        {
+          "file": "SysVSharedMemoryComponent.java",
+          "lines": 43,
+          "declares": [
+            "SysVSharedMemoryComponent"
+          ]
+        },
+        {
+          "file": "VirGLRendererComponent.java",
+          "lines": 101,
+          "declares": [
+            "VirGLRendererComponent"
+          ]
+        },
+        {
+          "file": "VortekRendererComponent.java",
+          "lines": 186,
+          "declares": [
+            "VortekRendererComponent",
+            "Options"
+          ]
+        },
+        {
+          "file": "XServerComponent.java",
+          "lines": 42,
+          "declares": [
+            "XServerComponent"
+          ]
+        }
+      ],
+      "com.winlator.xserver": [
+        {
+          "file": "Atom.java",
+          "lines": 108,
+          "declares": [
+            "Atom"
+          ]
+        },
+        {
+          "file": "ChildDrawable.java",
+          "lines": 16,
+          "declares": [
+            "ChildDrawable"
+          ]
+        },
+        {
+          "file": "ClientOpcodes.java",
+          "lines": 62,
+          "declares": [
+            "ClientOpcodes"
+          ]
+        },
+        {
+          "file": "Cursor.java",
+          "lines": 28,
+          "declares": [
+            "Cursor"
+          ]
+        },
+        {
+          "file": "CursorManager.java",
+          "lines": 52,
+          "declares": [
+            "CursorManager"
+          ]
+        },
+        {
+          "file": "Decoration.java",
+          "lines": 10,
+          "declares": [
+            "Decoration"
+          ]
+        },
+        {
+          "file": "DesktopHelper.java",
+          "lines": 85,
+          "declares": [
+            "DesktopHelper"
+          ]
+        },
+        {
+          "file": "Drawable.java",
+          "lines": 231,
+          "declares": [
+            "Drawable"
+          ]
+        },
+        {
+          "file": "DrawableManager.java",
+          "lines": 58,
+          "declares": [
+            "DrawableManager"
+          ]
+        },
+        {
+          "file": "EventListener.java",
+          "lines": 27,
+          "declares": [
+            "EventListener"
+          ]
+        },
+        {
+          "file": "GrabManager.java",
+          "lines": 73,
+          "declares": [
+            "GrabManager"
+          ]
+        },
+        {
+          "file": "GraphicsContext.java",
+          "lines": 90,
+          "declares": [
+            "GraphicsContext",
+            "Function",
+            "SubwindowMode"
+          ]
+        },
+        {
+          "file": "GraphicsContextManager.java",
+          "lines": 72,
+          "declares": [
+            "GraphicsContextManager"
+          ]
+        },
+        {
+          "file": "IDGenerator.java",
+          "lines": 10,
+          "declares": [
+            "IDGenerator"
+          ]
+        },
+        {
+          "file": "InputDeviceManager.java",
+          "lines": 346,
+          "declares": [
+            "InputDeviceManager"
+          ]
+        },
+        {
+          "file": "Keyboard.java",
+          "lines": 477,
+          "declares": [
+            "Keyboard",
+            "DelayedReleaseScheduler",
+            "OnKeyboardListener"
+          ]
+        },
+        {
+          "file": "Pixmap.java",
+          "lines": 24,
+          "declares": [
+            "Pixmap"
+          ]
+        },
+        {
+          "file": "PixmapFormat.java",
+          "lines": 14,
+          "declares": [
+            "PixmapFormat"
+          ]
+        },
+        {
+          "file": "PixmapManager.java",
+          "lines": 64,
+          "declares": [
+            "PixmapManager"
+          ]
+        },
+        {
+          "file": "Pointer.java",
+          "lines": 122,
+          "declares": [
+            "Pointer",
+            "Button",
+            "OnPointerMotionListener"
+          ]
+        },
+        {
+          "file": "Property.java",
+          "lines": 108,
+          "declares": [
+            "Property",
+            "Mode",
+            "Format"
+          ]
+        },
+        {
+          "file": "ResourceIDs.java",
+          "lines": 35,
+          "declares": [
+            "ResourceIDs"
+          ]
+        },
+        {
+          "file": "SHMSegmentManager.java",
+          "lines": 35,
+          "declares": [
+            "SHMSegmentManager"
+          ]
+        },
+        {
+          "file": "ScreenInfo.java",
+          "lines": 41,
+          "declares": [
+            "ScreenInfo"
+          ]
+        },
+        {
+          "file": "SelectionManager.java",
+          "lines": 44,
+          "declares": [
+            "SelectionManager",
+            "Selection"
+          ]
+        },
+        {
+          "file": "Visual.java",
+          "lines": 25,
+          "declares": [
+            "Visual",
+            "Type"
+          ]
+        },
+        {
+          "file": "Window.java",
+          "lines": 536,
+          "declares": [
+            "Window",
+            "StackMode",
+            "MapState",
+            "WMHints",
+            "Type"
+          ]
+        },
+        {
+          "file": "WindowAttributes.java",
+          "lines": 176,
+          "declares": [
+            "WindowAttributes",
+            "BackingStore",
+            "WindowClass",
+            "BitGravity",
+            "WinGravity"
+          ]
+        },
+        {
+          "file": "WindowManager.java",
+          "lines": 364,
+          "declares": [
+            "WindowManager",
+            "FocusRevertTo",
+            "OnWindowModificationListener"
+          ]
+        },
+        {
+          "file": "XClient.java",
+          "lines": 183,
+          "declares": [
+            "XClient"
+          ]
+        },
+        {
+          "file": "XClientConnectionHandler.java",
+          "lines": 26,
+          "declares": [
+            "XClientConnectionHandler"
+          ]
+        },
+        {
+          "file": "XClientRequestHandler.java",
+          "lines": 433,
+          "declares": [
+            "XClientRequestHandler"
+          ]
+        },
+        {
+          "file": "XKeycode.java",
+          "lines": 158,
+          "declares": [
+            "XKeycode"
+          ]
+        },
+        {
+          "file": "XLock.java",
+          "lines": 7,
+          "declares": [
+            "XLock"
+          ]
+        },
+        {
+          "file": "XResource.java",
+          "lines": 15,
+          "declares": [
+            "XResource"
+          ]
+        },
+        {
+          "file": "XResourceManager.java",
+          "lines": 34,
+          "declares": [
+            "XResourceManager",
+            "OnResourceLifecycleListener"
+          ]
+        },
+        {
+          "file": "XServer.java",
+          "lines": 246,
+          "declares": [
+            "XServer",
+            "Lockable",
+            "SingleXLock",
+            "MultiXLock"
+          ]
+        }
+      ],
+      "com.winlator.xserver.errors": [
+        {
+          "file": "BadAccess.java",
+          "lines": 8,
+          "declares": [
+            "BadAccess"
+          ]
+        },
+        {
+          "file": "BadAlloc.java",
+          "lines": 8,
+          "declares": [
+            "BadAlloc"
+          ]
+        },
+        {
+          "file": "BadAtom.java",
+          "lines": 8,
+          "declares": [
+            "BadAtom"
+          ]
+        },
+        {
+          "file": "BadCursor.java",
+          "lines": 8,
+          "declares": [
+            "BadCursor"
+          ]
+        },
+        {
+          "file": "BadDrawable.java",
+          "lines": 8,
+          "declares": [
+            "BadDrawable"
+          ]
+        },
+        {
+          "file": "BadFence.java",
+          "lines": 8,
+          "declares": [
+            "BadFence"
+          ]
+        },
+        {
+          "file": "BadGraphicsContext.java",
+          "lines": 8,
+          "declares": [
+            "BadGraphicsContext"
+          ]
+        },
+        {
+          "file": "BadIdChoice.java",
+          "lines": 8,
+          "declares": [
+            "BadIdChoice"
+          ]
+        },
+        {
+          "file": "BadImplementation.java",
+          "lines": 8,
+          "declares": [
+            "BadImplementation"
+          ]
+        },
+        {
+          "file": "BadMatch.java",
+          "lines": 8,
+          "declares": [
+            "BadMatch"
+          ]
+        },
+        {
+          "file": "BadPixmap.java",
+          "lines": 8,
+          "declares": [
+            "BadPixmap"
+          ]
+        },
+        {
+          "file": "BadSHMSegment.java",
+          "lines": 8,
+          "declares": [
+            "BadSHMSegment"
+          ]
+        },
+        {
+          "file": "BadValue.java",
+          "lines": 8,
+          "declares": [
+            "BadValue"
+          ]
+        },
+        {
+          "file": "BadWindow.java",
+          "lines": 8,
+          "declares": [
+            "BadWindow"
+          ]
+        },
+        {
+          "file": "GLXBadContext.java",
+          "lines": 8,
+          "declares": [
+            "GLXBadContext"
+          ]
+        },
+        {
+          "file": "GLXBadFBConfig.java",
+          "lines": 8,
+          "declares": [
+            "GLXBadFBConfig"
+          ]
+        },
+        {
+          "file": "GLXBadWindow.java",
+          "lines": 8,
+          "declares": [
+            "GLXBadWindow"
+          ]
+        },
+        {
+          "file": "XRequestError.java",
+          "lines": 41,
+          "declares": [
+            "XRequestError"
+          ]
+        }
+      ],
+      "com.winlator.xserver.events": [
+        {
+          "file": "ButtonPress.java",
+          "lines": 11,
+          "declares": [
+            "ButtonPress"
+          ]
+        },
+        {
+          "file": "ButtonRelease.java",
+          "lines": 11,
+          "declares": [
+            "ButtonRelease"
+          ]
+        },
+        {
+          "file": "ConfigureNotify.java",
+          "lines": 52,
+          "declares": [
+            "ConfigureNotify"
+          ]
+        },
+        {
+          "file": "ConfigureRequest.java",
+          "lines": 55,
+          "declares": [
+            "ConfigureRequest"
+          ]
+        },
+        {
+          "file": "CreateNotify.java",
+          "lines": 37,
+          "declares": [
+            "CreateNotify"
+          ]
+        },
+        {
+          "file": "DestroyNotify.java",
+          "lines": 31,
+          "declares": [
+            "DestroyNotify"
+          ]
+        },
+        {
+          "file": "EnterNotify.java",
+          "lines": 11,
+          "declares": [
+            "EnterNotify"
+          ]
+        },
+        {
+          "file": "Event.java",
+          "lines": 41,
+          "declares": [
+            "Event"
+          ]
+        },
+        {
+          "file": "Expose.java",
+          "lines": 41,
+          "declares": [
+            "Expose"
+          ]
+        },
+        {
+          "file": "InputDeviceEvent.java",
+          "lines": 56,
+          "declares": [
+            "InputDeviceEvent"
+          ]
+        },
+        {
+          "file": "KeyPress.java",
+          "lines": 11,
+          "declares": [
+            "KeyPress"
+          ]
+        },
+        {
+          "file": "KeyRelease.java",
+          "lines": 11,
+          "declares": [
+            "KeyRelease"
+          ]
+        },
+        {
+          "file": "LeaveNotify.java",
+          "lines": 11,
+          "declares": [
+            "LeaveNotify"
+          ]
+        },
+        {
+          "file": "MapNotify.java",
+          "lines": 32,
+          "declares": [
+            "MapNotify"
+          ]
+        },
+        {
+          "file": "MapRequest.java",
+          "lines": 31,
+          "declares": [
+            "MapRequest"
+          ]
+        },
+        {
+          "file": "MappingNotify.java",
+          "lines": 34,
+          "declares": [
+            "MappingNotify",
+            "Request"
+          ]
+        },
+        {
+          "file": "MotionNotify.java",
+          "lines": 11,
+          "declares": [
+            "MotionNotify"
+          ]
+        },
+        {
+          "file": "PointerWindowEvent.java",
+          "lines": 62,
+          "declares": [
+            "PointerWindowEvent",
+            "Detail",
+            "Mode"
+          ]
+        },
+        {
+          "file": "PresentCompleteNotify.java",
+          "lines": 51,
+          "declares": [
+            "PresentCompleteNotify"
+          ]
+        },
+        {
+          "file": "PresentConfigureNotify.java",
+          "lines": 60,
+          "declares": [
+            "PresentConfigureNotify"
+          ]
+        },
+        {
+          "file": "PresentIdleNotify.java",
+          "lines": 47,
+          "declares": [
+            "PresentIdleNotify"
+          ]
+        },
+        {
+          "file": "PropertyNotify.java",
+          "lines": 37,
+          "declares": [
+            "PropertyNotify"
+          ]
+        },
+        {
+          "file": "RawEvent.java",
+          "lines": 23,
+          "declares": [
+            "RawEvent"
+          ]
+        },
+        {
+          "file": "ResizeRequest.java",
+          "lines": 34,
+          "declares": [
+            "ResizeRequest"
+          ]
+        },
+        {
+          "file": "SelectionClear.java",
+          "lines": 34,
+          "declares": [
+            "SelectionClear"
+          ]
+        },
+        {
+          "file": "UnmapNotify.java",
+          "lines": 32,
+          "declares": [
+            "UnmapNotify"
+          ]
+        },
+        {
+          "file": "XIRawButtonPressNotify.java",
+          "lines": 40,
+          "declares": [
+            "XIRawButtonPressNotify"
+          ]
+        },
+        {
+          "file": "XIRawButtonReleaseNotify.java",
+          "lines": 40,
+          "declares": [
+            "XIRawButtonReleaseNotify"
+          ]
+        },
+        {
+          "file": "XIRawMotionNotify.java",
+          "lines": 48,
+          "declares": [
+            "XIRawMotionNotify"
+          ]
+        }
+      ],
+      "com.winlator.xserver.extensions": [
+        {
+          "file": "BigReqExtension.java",
+          "lines": 37,
+          "declares": [
+            "BigReqExtension"
+          ]
+        },
+        {
+          "file": "DRI3Extension.java",
+          "lines": 210,
+          "declares": [
+            "DRI3Extension",
+            "ClientOpcodes"
+          ]
+        },
+        {
+          "file": "Extension.java",
+          "lines": 55,
+          "declares": [
+            "Extension"
+          ]
+        },
+        {
+          "file": "GLXEnums.java",
+          "lines": 97,
+          "declares": [
+            "GLXEnums"
+          ]
+        },
+        {
+          "file": "GLXExtension.java",
+          "lines": 394,
+          "declares": [
+            "GLXExtension",
+            "ClientOpcodes"
+          ]
+        },
+        {
+          "file": "GenericEventExtension.java",
+          "lines": 45,
+          "declares": [
+            "GenericEventExtension"
+          ]
+        },
+        {
+          "file": "MITSHMExtension.java",
+          "lines": 160,
+          "declares": [
+            "MITSHMExtension",
+            "ClientOpcodes"
+          ]
+        },
+        {
+          "file": "PresentExtension.java",
+          "lines": 280,
+          "declares": [
+            "PresentExtension",
+            "CompleteKind",
+            "CompleteMode",
+            "ClientOpcodes",
+            "PresentEvent"
+          ]
+        },
+        {
+          "file": "SyncExtension.java",
+          "lines": 149,
+          "declares": [
+            "SyncExtension",
+            "ClientOpcodes"
+          ]
+        },
+        {
+          "file": "XComposite.java",
+          "lines": 120,
+          "declares": [
+            "XComposite",
+            "UpdateMode",
+            "ClientOpcodes"
+          ]
+        },
+        {
+          "file": "XInputExtension.java",
+          "lines": 274,
+          "declares": [
+            "XInputExtension",
+            "DeviceClass",
+            "DeviceID",
+            "ClientOpcodes",
+            "XIEvent"
+          ]
+        }
+      ],
+      "com.winlator.xserver.requests": [
+        {
+          "file": "AtomRequests.java",
+          "lines": 51,
+          "declares": [
+            "AtomRequests"
+          ]
+        },
+        {
+          "file": "CursorRequests.java",
+          "lines": 69,
+          "declares": [
+            "CursorRequests"
+          ]
+        },
+        {
+          "file": "DrawRequests.java",
+          "lines": 202,
+          "declares": [
+            "DrawRequests",
+            "Format",
+            "CoordinateMode"
+          ]
+        },
+        {
+          "file": "ExtensionRequests.java",
+          "lines": 40,
+          "declares": [
+            "ExtensionRequests"
+          ]
+        },
+        {
+          "file": "FontRequests.java",
+          "lines": 37,
+          "declares": [
+            "FontRequests"
+          ]
+        },
+        {
+          "file": "GrabRequests.java",
+          "lines": 66,
+          "declares": [
+            "GrabRequests",
+            "Status"
+          ]
+        },
+        {
+          "file": "GraphicsContextRequests.java",
+          "lines": 44,
+          "declares": [
+            "GraphicsContextRequests"
+          ]
+        },
+        {
+          "file": "KeyboardRequests.java",
+          "lines": 58,
+          "declares": [
+            "KeyboardRequests"
+          ]
+        },
+        {
+          "file": "PixmapRequests.java",
+          "lines": 36,
+          "declares": [
+            "PixmapRequests"
+          ]
+        },
+        {
+          "file": "SelectionRequests.java",
+          "lines": 45,
+          "declares": [
+            "SelectionRequests"
+          ]
+        },
+        {
+          "file": "WindowRequests.java",
+          "lines": 472,
+          "declares": [
+            "WindowRequests"
+          ]
+        }
+      ]
+    }
+  },
+  "box64": {
+    "presets": {
+      "STABILITY": {
+        "BOX64_DYNAREC_SAFEFLAGS": "2",
+        "BOX64_DYNAREC_FASTNAN": "0",
+        "BOX64_DYNAREC_FASTROUND": "0",
+        "BOX64_DYNAREC_X87DOUBLE": "1",
+        "BOX64_DYNAREC_BIGBLOCK": "0",
+        "BOX64_DYNAREC_STRONGMEM": "2",
+        "BOX64_DYNAREC_FORWARD": "128",
+        "BOX64_DYNAREC_CALLRET": "0",
+        "BOX64_DYNAREC_WAIT": "0",
+        "BOX64_DYNAREC_NATIVEFLAGS": "0",
+        "BOX64_DYNAREC_WEAKBARRIER": "0"
+      },
+      "CONSERVATIVE": {
+        "BOX64_DYNAREC_SAFEFLAGS": "2",
+        "BOX64_DYNAREC_FASTNAN": "0",
+        "BOX64_DYNAREC_FASTROUND": "0",
+        "BOX64_DYNAREC_X87DOUBLE": "1",
+        "BOX64_DYNAREC_BIGBLOCK": "1",
+        "BOX64_DYNAREC_STRONGMEM": "1",
+        "BOX64_DYNAREC_FORWARD": "128",
+        "BOX64_DYNAREC_CALLRET": "0",
+        "BOX64_DYNAREC_WAIT": "1",
+        "BOX64_DYNAREC_NATIVEFLAGS": "0",
+        "BOX64_DYNAREC_WEAKBARRIER": "1"
+      },
+      "INTERMEDIATE": {
+        "BOX64_DYNAREC_SAFEFLAGS": "2",
+        "BOX64_DYNAREC_FASTNAN": "1",
+        "BOX64_DYNAREC_FASTROUND": "0",
+        "BOX64_DYNAREC_X87DOUBLE": "1",
+        "BOX64_DYNAREC_BIGBLOCK": "2",
+        "BOX64_DYNAREC_STRONGMEM": "0",
+        "BOX64_DYNAREC_FORWARD": "128",
+        "BOX64_DYNAREC_CALLRET": "0",
+        "BOX64_DYNAREC_WAIT": "1",
+        "BOX64_DYNAREC_NATIVEFLAGS": "0",
+        "BOX64_DYNAREC_WEAKBARRIER": "2"
+      },
+      "PERFORMANCE": {
+        "BOX64_DYNAREC_SAFEFLAGS": "1",
+        "BOX64_DYNAREC_FASTNAN": "1",
+        "BOX64_DYNAREC_FASTROUND": "1",
+        "BOX64_DYNAREC_X87DOUBLE": "0",
+        "BOX64_DYNAREC_BIGBLOCK": "3",
+        "BOX64_DYNAREC_STRONGMEM": "0",
+        "BOX64_DYNAREC_FORWARD": "512",
+        "BOX64_DYNAREC_CALLRET": "1",
+        "BOX64_DYNAREC_WAIT": "1",
+        "BOX64_DYNAREC_NATIVEFLAGS": "1",
+        "BOX64_DYNAREC_WEAKBARRIER": "2"
+      }
+    },
+    "rc_fields": []
+  },
+  "graphics_drivers": [
+    [
+      "TURNIP",
+      "turnip"
+    ],
+    [
+      "VORTEK",
+      "vortek"
+    ],
+    [
+      "ZINK",
+      "zink"
+    ],
+    [
+      "VIRGL",
+      "virgl"
+    ],
+    [
+      "GLADIO",
+      "gladio"
+    ]
+  ],
+  "dx_wrappers": [
+    [
+      "WINED3D",
+      "wined3d"
+    ],
+    [
+      "DXVK",
+      "dxvk"
+    ],
+    [
+      "VKD3D",
+      "vkd3d"
+    ],
+    [
+      "CNC_DDRAW",
+      "cnc-ddraw"
+    ],
+    [
+      "D7VK",
+      "d7vk"
+    ]
+  ],
+  "xenvironment_components": [
+    "ALSAServerComponent",
+    "GuestProgramLauncherComponent",
+    "NetworkInfoUpdateComponent",
+    "PulseAudioComponent",
+    "SysVSharedMemoryComponent",
+    "VirGLRendererComponent",
+    "VortekRendererComponent",
+    "XServerComponent"
+  ]
+}
