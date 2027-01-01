@@ -64,7 +64,7 @@ class GameScanner(private val context: Context) {
     /**
      * Classifies a single candidate directory using the exact Stage 1 priority:
      *   1) Unity (UnityPlayer.dll / GameAssembly.dll / *_Data/)
-     *   2) Ren'Py (renpy/ + game/*.rpyc|*.rpy)
+     *   2) Ren'Py (renpy/ folder plus game/ .rpyc or .rpy files)
      *   3) Win32 / Win64 .exe (PE header inspection)
      */
     fun classifyDirectory(dir: File): GameEntry? {
