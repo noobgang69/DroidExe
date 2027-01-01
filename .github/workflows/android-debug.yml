@@ -50,6 +50,7 @@ jobs:
       - name: Collect APK and verify signature
         if: success()
         run: |
+          set -o pipefail
           mkdir -p out
           cp app/build/outputs/apk/debug/*.apk out/DroidExe-debug.apk
           sha256sum out/DroidExe-debug.apk > out/DroidExe-debug.apk.sha256
