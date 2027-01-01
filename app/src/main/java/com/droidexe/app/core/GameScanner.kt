@@ -69,7 +69,7 @@ class GameScanner(private val context: Context) {
      */
     fun classifyDirectory(dir: File): GameEntry? {
         if (!dir.isDirectory) return null
-        val files = dir.listFiles().orEmpty()
+        val files: Array<File> = dir.listFiles() ?: emptyArray()
         if (files.isEmpty()) return null
 
         val lowerMap = files.associateBy { it.name.lowercase(Locale.US) }
