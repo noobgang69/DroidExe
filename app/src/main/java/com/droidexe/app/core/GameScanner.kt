@@ -29,26 +29,31 @@ class GameScanner(private val context: Context) {
         val discovered = mutableListOf<GameEntry>()
         val seenIds = mutableSetOf<String>()
 
+        fun record(entry: GameEntry?) {
+            if (entry != null && seenIds.add(entry.id)) discovered.add(entry)
+        }
+
         for (root in searchRoots) {
             if (!root.exists() || !root.isDirectory) continue
 
             // Check if the root itself is a single game folder
-            classifyDirectory(root)?.let { entry ->
-                if (seenIds.add(entry.id)) discovered += entry
-                return@let
+            val rootEntry = classifyDirectory(root)
+            if (rootEntry != null) {
+                record(rootEntry)
+                continue
             }
 
             // Otherwise scan direct child directories (depth 1..2)
-            root.listFiles()?.filter { it.isDirectory && !it.name.startsWith(".") }?.forEach { child ->
+            val children = root.listFiles()?.filter { it.isDirectory && !it.name.startsWith(".") } ?: emptyList()
+            for (child in children) {
                 val direct = classifyDirectory(child)
                 if (direct != null) {
-                    if (seenIds.add(direct.id)) discovered += direct
-                } else {
-                    child.listFiles()?.filter { it.isDirectory && !it.name.startsWith(".") }?.forEach { grandChild ->
-                        classifyDirectory(grandChild)?.let { nested ->
-                            if (seenIds.add(nested.id)) discovered += nested
-                        }
-                    }
+                    record(direct)
+                    continue
+                }
+                val grandChildren = child.listFiles()?.filter { it.isDirectory && !it.name.startsWith(".") } ?: emptyList()
+                for (grandChild in grandChildren) {
+                    record(classifyDirectory(grandChild))
                 }
             }
         }
